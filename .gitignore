@@ -1,0 +1,9 @@
+# local ignores - ember-notes
+tmp/
+.direnv/
+dist/
+.idea/
+*.swo
+coverage/
+.obsidian/workspace.json
+.DS_Store
